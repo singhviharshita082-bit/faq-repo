@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    
+</head>
+<body>
+    <section class="faqsection">
+        <h2>FAQS</h2>
+        <p>Your Dream Home Awaits you to Own Exquisite Site in the Smart CityCity Mohali Project.</p>
+        <div class="faqinner">
+
+            <div class="faqQuestion">
+                <h2>Where is it located?<span>+</span></h2>
+                <p>SMART CITY Plotted Development is located Off Main Road - South Mohali.</p>
+            </div>
+            <div class="faqQuestion">
+                <h2>How far is Smart City from aero City?<span>+</span></h2>
+                <p>SThe project is just a 5 Mins Drive Away from the Aero City & IT City Mohali.</p>
+            </div>
+            <div class="faqQuestion">
+                <h2>How many plot units are there?<span>+</span></h2>
+                <p>SMART CITY offers 446 premium plots Near Aero City.</p>
+            </div>
+            <div class="faqQuestion">
+                <h2>What is the total land area<span>+</span></h2>
+                <p>The unique plotted development spans across 22 acres.</p>
+            </div>
+            <div class="faqQuestion">
+                <h2>What is the area of the plots?<span>+</span></h2>
+                <p>The area of plots ranges from 80 Gaz To 150 Gaz</p>
+            </div>
+            <div class="faqQuestion">
+                <h2>ARe the plots ready to register?<span>+</span></h2>
+                <p>Yes, the plots are ready to register.</p>
+            </div>
+            
+        </div>
+
+    </section>
+    
+</body>
+<script>
+    let allOuestion=document.querySelectorAll(".faqQuestion h2")
+    allOuestion.forEach((element,index)=>{
+        element.addEventListener("click",()=>{
+            allOuestion.forEach((question,innerIndex)=>{
+                if(index!=innerIndex){
+                    question.lastElementChild.innerHTML="+"
+                    question.nextElementSibling.classList.remove('showAns')
+                }
+            })
+
+            if(element.lastElementChild.innerHTML=="+"){
+                element.lastElementChild.innerHTML="-"
+            }
+            else{
+                element.lastElementChild.innerHTML="+"
+            }
+            element.nextElementSibling.classList.toggle('showAns')
+        })
+    })
+</script>
+</html>

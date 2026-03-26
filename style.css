@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+.faqsection>h2{
+    text-align: center;
+    padding: 20px 0px;
+
+}
+.faqsection>p{
+    text-align: center;
+    padding-bottom: 10px
+
+}
+.faqinner{
+    max-width: 1000px;
+    margin: auto;
+    
+
+}
+.faqQuestion{
+    border: 1px solid #ccc;
+
+
+    margin-bottom: 10px;
+    
+}
+.faqQuestion h2{
+    background-color: aquamarine;
+    color: black;
+    font-size: 18px;
+    padding: 10px;
+    position: relative;
+
+
+}
+.faqQuestion p{
+    padding: 10px;
+    display: none;
+}
+.faqQuestion span{
+    position: absolute;
+    right: 0px;
+    padding-right: 20px ;
+
+}
+.showAns{
+    display: block !important;
+}
